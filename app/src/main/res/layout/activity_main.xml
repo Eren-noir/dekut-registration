@@ -62,8 +62,10 @@
 
             <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
                 android:text="Department" android:textStyle="bold" />
-            <Spinner android:id="@+id/spDepartment" android:layout_width="match_parent"
-                android:layout_height="48dp" android:layout_marginBottom="20dp" />
+            <TextView android:id="@+id/tvDepartment" android:layout_width="match_parent"
+                android:layout_height="48dp" android:gravity="center_vertical"
+                android:text="Chosen automatically from the course"
+                android:layout_marginBottom="20dp" />
 
             <Button android:id="@+id/btnNext" android:layout_width="match_parent"
                 android:layout_height="56dp" android:text="Save &amp; Continue →" />
